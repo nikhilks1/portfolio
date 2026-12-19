@@ -1,197 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfoliot</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@200..900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action mailto:; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CCNA-certified Network Engineer at Tata Consultancy Services. Enterprise routing, switching, network security and operations.">
+<meta name="theme-color" content="#0b0b0d">
+<title>Nikhil K S · Network Engineer — Kochi</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nikhil K S · Network Engineer">
+<meta property="og:description" content="CCNA-certified Network Engineer at Tata Consultancy Services. Enterprise routing, switching, network security and operations.">
+<meta property="og:image" content="https://nikhilks.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nikhil K S · Network Engineer">
+<meta name="twitter:description" content="CCNA-certified Network Engineer at Tata Consultancy Services. Enterprise routing, switching, network security and operations.">
+<meta name="twitter:image" content="https://nikhilks.vercel.app/og.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Person", "name": "Nikhil K S", "jobTitle": "Network Engineer", "email": "mailto:nikhilks231@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Kochi", "addressRegion": "Kerala", "addressCountry": "IN"}, "sameAs": ["https://github.com/nikhilks1", "https://www.linkedin.com/in/nikhilks1"], "knowsAbout": ["BGP", "OSPF", "Cisco Meraki", "Cisco DNA Center", "Cisco ISE", "Palo Alto NGFW", "Infoblox"]}
+</script>
+<link rel="preload" href="./assets/vendor/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/portfolio.css">
+<script defer src="./assets/portfolio.js"></script>
+<script defer src="./assets/topology.js"></script>
 </head>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-<body>
+<body id="top">
 
-    <div id="container">
-        <!-- navbar -->
-    <nav>
-            <img class="logo" src="/images/nlogo.png" alt="logo">
-       
-        <ul>
-        <li class="listitems"><a class="links" href="#home">HOME</a></li>
-        <li class="listitems"><a class="links" href="#about">ABOUT</a></li>
-        <li class="listitems"><a class="links" href="#skills">SKILLS</a>
-        <li class="listitems"><a class="links" href="#contact">CONTACT</a></li>
-        </ul>
+<div id="spine" aria-hidden="true"><div class="fill"></div><div class="packet"></div></div>
+<div class="marker" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0"><b id="pct" aria-hidden="true">0%</b><span aria-hidden="true">transmitted</span></div>
 
-    </nav>
-        <!--home-->
+<a class="skip" href="#about">Skip to content</a>
+<nav class="top" aria-label="Main navigation">
+  <a class="logo" href="#top">Nikhil<span>.</span>KS</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">☰ Menu</button>
+  <div class="links" id="navlinks">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#exp">Experience</a>
+    <a href="#work">Work</a><a href="#contact">Contact</a>
+  </div>
+</nav>
 
+<main class="wrap">
 
-        <section id="home">
-            <span  class="home-contents">
-                <h1 id="username">Nikhil <span id="lname">K S</span></h1></span><h1>
-                    <p id="user-details">Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br> Nemo repellat modi reprehenderit, dolores ea!</p><br>
-                    <a id="download"  href="/images/Resume.png" download="">DOWNLOAD CV</a>
-
-            </div>
-
-
-            <div class="home-images">
-                <img id="shape"  class="group1" src="/images/2.png" alt="">
-                <img id="girl"  class="group1" src="/images/3.png" alt="">
-
-            </div>
-        
-        </section>
-        <!-- about -->
-
-        <section id="about">
-            <div class="section-head">
-                <h2 class="main-head">About Me</h2>
-                <span class="sub-head">Introduction</span>
-            </div>
-            
-            <div class="about-body">
-                <div class="about-image">
-                    <img src="/images/3.png" alt="about">
-                </div>
-            <div class="about-contents">
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore qui non temporibus excepturi eum voluptates id doloremque doloribus nisi unde quos dicta voluptatibus, aspernatur itaque laudantium recusandae dignissimos et iste.</p>
-                <div class="information">
-                    <div class="info-box">
-                        <i class="fa-solid fa-user"></i>
-                        <span>Nikhil KS</span>
-
-                    </div>
-                    <div class="info-box">
-                        <i class="fa-solid fa-phone"></i>
-                        <span>9999999999</span>
-
-                    </div>
-                    <div class="info-box">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>abc@gmail.com</span>
-
-                    </div>
-                </div>
-
-            </div>
-
-
-
-            </div>
-        </section>
-        <!-- skills -->
-
-        <section id="skills">
-            <div class="section-head">
-                <h1>My Skills</h1>
-            </div>
-            <div>
-                <img src="/images/image.png" class="myskills">
-            </div>
-        
-            <div class="skills-contents">
-                <div class="progress-bars">
-                    <!-- html -->
-                    <div class="bar">
-                        <h3 class="bar-head">HTML</h3>
-                        <span class="bar-percentage">90%</span>
-                        <div class="base-bar"></div>
-                        <div class="base-bar html-bar"></div>
-                        
-                            
-                        </div>
-                    
-
-                    <!-- css -->
-                    <div class="bar">
-                        <h3 class="bar-head">CSS</h3>
-                        <span class="bar-percentage">85%</span>
-                        <div class="base-bar"></div>
-                        <div class="base-bar css-bar"></div>
-                    </div>
-
-
-                    <!-- js -->
-                    <div class="bar">
-                        <h3 class="bar-head">JS</h3>
-                        <span class="bar-percentage">90%</span>
-                        <div class="base-bar"></div>
-                        <div class="base-bar js-bar"></div>
-                    </div>
-                
-
-                    <!-- react -->
-                    <div class="bar">
-                        <h3 class="bar-head">react</h3>
-                        <span class="bar-percentage">80%</span>
-                        <div class="base-bar"></div>
-                        <div class="base-bar react-bar"></div>
-                    </div>
-                    
-            </div>
-
-
-
-        </section>
-        <!-- contact -->
-
-        <section id="contact">
-           <div class="section-head">
-                <h2 class="main-head">Contact Us</h2>
-                <span class="sub-head">My Contact</span>
-           </div>
-
-        <!-- icons -->
-           <div class="icon-collection">
-            <div class="icon">
-                <a href="" target="_blank">
-                    <i class="fa-brands fa-linkedin-in brands"></i>
-                </a>
-            </div>
-
-            <div class="icon">
-                <a href="" target="_blank">
-                    <i class="fa-brands fa-github brands"></i>
-                </a>
-            </div>
-
-            <div class="icon">
-                <a href="" target="_blank">
-                    <i class="fa-brands fa-twitter brands"></i>
-                </a>
-            </div>
-
-            <div class="icon">
-                <a href="" target="_blank">
-                    <i class="fa-brands fa-facebook brands"></i>
-                </a>
-            </div>
-
-            <div class="icon">
-                <a href="" target="_blank">
-                    <i class="fa-brands fa-youtube brands"></i>
-                </a>
-            </div>
-
-            <div class="icon">
-                <a href="" target="_blank">
-                    <i class="fa-solid fa-envelope brands"></i>
-                </a>
-            </div>
-           </div>
-        </section>
-        <!-- footer -->
-
-        <footer>
-            <p class="copyright"> &copy; My Portfolio Website 2024,All Rights Reserved to &reg; Nikhil KS lllllllll</p>
-            <div class="icon up-arrow">
-                <a href="#container"><i class= "fa-solid fa-angle-up brands"></i></a>
-            </div>
-        </footer>
+<header class="hero">
+  <canvas id="net3d" aria-hidden="true"></canvas>
+  <div class="hero-content">
+    <p class="tag">NIKHIL · NETWORK ENGINEER<span class="cert-divider"> · </span><span class="cert">CCNA CERTIFIED</span></p>
+    <h1>
+      <span class="line"><span>Making</span></span>
+      <span class="line"><span>networks work</span></span>
+      <span class="line"><span>silently.</span></span>
+    </h1>
+    <p>CCNA-certified network engineer supporting global enterprise networks through proactive monitoring, routing, switching and network security.</p>
+    <div class="btns">
+      <a class="btn solid" id="cv-download" href="./files/Nikhil_KS_NetworkEngineer.pdf" download="Nikhil_KS_NetworkEngineer.pdf">Download CV</a>
+      <a class="btn line" href="#work">See the work</a>
     </div>
-    
+  </div>
+  <span class="scroll-hint">SCROLL ▼</span>
+</header>
+
+<div class="marquee"><div class="track" id="mq">
+  <span><b>CCNA</b> certified</span><span><b>BGP</b> · OSPF · EIGRP</span><span><b>Cisco Meraki</b> MS / MX / MR</span>
+  <span><b>Cisco DNA Center</b> &amp; Cisco ISE</span><span><b>Palo Alto</b> NGFW</span>
+  <span><b>HP Aruba</b> ClearPass</span><span><b>Zscaler</b> ZPA · Zero Trust</span>
+  <span><b>Infoblox</b> DNS · DHCP · IPAM</span><span><b>24/7</b> enterprise network operations</span>
+</div></div>
+
+<section id="about" class="about" aria-labelledby="about-title">
+  <p class="sec-tag" id="about-title">01 / About</p>
+  <p class="lede reveal">I’m a CCNA-certified Network Engineer. I monitor enterprise networks, troubleshoot incidents, and carry out approved changes across wired and wireless environments.</p>
+  <div class="stats">
+    <div class="stat reveal"><b data-count="24" data-suffix="/7">24/7</b><span>enterprise network monitoring</span></div>
+    <div class="stat reveal"><b>20–30%</b><span>less downtime through proactive monitoring</span></div>
+    <div class="stat reveal"><b>CCNA</b><span>Cisco certified</span></div>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skills-title">
+  <p class="sec-tag">02 / Skills</p>
+  <h2 class="big" id="skills-title">What I run in production.</h2>
+  <div class="skillrows">
+    <div class="row reveal"><h3>Routing &amp; Switching</h3>
+      <div class="tags"><span class="tag">BGP</span><span class="tag">OSPF</span><span class="tag">EIGRP</span><span class="tag">IS-IS</span><span class="tag">802.1Q VLANs</span><span class="tag">STP/RSTP</span><span class="tag">EtherChannel/LACP</span><span class="tag">HSRP/VRRP</span><span class="tag">Switch Port Configuration</span></div></div>
+    <div class="row reveal"><h3>Network Security</h3>
+      <div class="tags"><span class="tag">Palo Alto NGFW</span><span class="tag">Cisco ISE</span><span class="tag">HP Aruba ClearPass</span><span class="tag">Zscaler</span><span class="tag">Cato Networks</span><span class="tag">802.1X</span><span class="tag">ACLs</span><span class="tag">NAT/PAT</span><span class="tag">IPsec</span></div></div>
+    <div class="row reveal"><h3>Cisco Platforms</h3>
+      <div class="tags"><span class="tag">Cisco IOS / IOS-XE</span><span class="tag">Cisco Meraki MS/MX/MR</span><span class="tag">Cisco DNA Center</span><span class="tag">Cisco ISE</span></div></div>
+    <div class="row reveal"><h3>Wireless Networking</h3>
+      <div class="tags"><span class="tag">Cisco Meraki MR</span><span class="tag">Wireless monitoring</span><span class="tag">Wi-Fi troubleshooting</span></div></div>
+    <div class="row reveal"><h3>Operations Tools</h3>
+      <div class="tags"><span class="tag">Infoblox DNS/DHCP/IPAM</span><span class="tag">SolarWinds</span><span class="tag">OpManager</span><span class="tag">Wireshark</span><span class="tag">ServiceNow</span><span class="tag">ManageEngine</span><span class="tag">PuTTY</span></div></div>
+    <div class="row reveal"><h3>Network Operations</h3>
+      <div class="tags"><span class="tag">Incident management</span><span class="tag">Change management</span><span class="tag">Firmware upgrades</span><span class="tag">Network diagrams &amp; documentation</span><span class="tag">SLA compliance</span><span class="tag">Stakeholder communication</span><span class="tag">Vendor coordination</span></div></div>
+  </div>
+</section>
+
+<section id="exp" aria-labelledby="exp-title">
+  <p class="sec-tag">03 / Experience</p>
+  <h2 class="big" id="exp-title">Network operations at TCS.</h2>
+  <div class="xp reveal"><span class="yrs">Nov 2024 — Present</span><div><h3>Network Administrator</h3><p class="org">Tata Consultancy Services · Kochi</p>
+    <p>Monitor global enterprise networks, carry out approved changes and coordinate vendor escalations. Work with Cisco Meraki, Cisco DNA Center, Cisco ISE, Palo Alto NGFW and Infoblox.</p>
+    <p>Prepare daily and monthly device health reports and maintain network diagrams.</p>
+    <p>Use PuTTY to back up configurations on switches running Cisco IOS and on HP switches.</p>
+    <p>Participate in client meetings and Change Advisory Board (CAB) reviews.</p>
+  </div></div>
+</section>
+
+<section id="work" aria-labelledby="work-title">
+  <p class="sec-tag">04 / Case studies</p>
+  <h2 class="big" id="work-title">Work that stayed up.</h2>
+  <div class="stack">
+    <article class="card"><div>
+      <p class="id">CS-01 · Infrastructure changes</p>
+      <h3>Meraki switch migrations</h3>
+      <p>Led switch migrations across enterprise sites, from configuration staging and cutover to testing and post-migration validation.</p>
+      <p class="win">Validated connectivity after cutover</p></div>
+      <span class="n" aria-hidden="true">01</span></article>
+    <article class="card"><div>
+      <p class="id">CS-02 · Network reliability</p>
+      <h3>Enterprise incident response</h3>
+      <p>Worked with site teams to resolve alerts and troubleshoot wired and wireless issues across corporate IT and manufacturing OT networks.</p>
+      <p class="win">20–30% less downtime through proactive monitoring and rapid resolution</p></div>
+      <span class="n" aria-hidden="true">02</span></article>
+    <article class="card"><div>
+      <p class="id">CS-03 · Security &amp; services</p>
+      <h3>Network assurance and access</h3>
+      <p>Used Cisco DNA Center to investigate connectivity and compliance issues, administered Palo Alto firewall policies and Cisco ISE access controls, and managed DNS, DHCP and IPAM through Infoblox.</p>
+      <p class="win">Supported connectivity and access across enterprise networks</p></div>
+      <span class="n" aria-hidden="true">03</span></article>
+    <article class="card"><div>
+      <p class="id">CS-04 · Change management</p>
+      <h3>Approved network changes</h3>
+      <p>Tested SD-WAN failover in both directions with site teams during disaster recovery drills. Configured switch ports, changed native VLANs and reassigned ports for security. Updated ACLs and upgraded Palo Alto Panorama, Cisco IOS and Meraki switch firmware.</p>
+      <p class="win">Zero unplanned outages during change windows</p></div>
+      <span class="n" aria-hidden="true">04</span></article>
+  </div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="contact-title">
+  <p class="sec-tag">05 / Contact</p>
+  <h2 class="big" id="contact-title">Route your traffic here.</h2>
+  <a class="mail" href="mailto:nikhilks231@gmail.com">nikhilks231@gmail.com</a>
+  <div class="meta">
+    <a href="https://www.linkedin.com/in/nikhilks1">LinkedIn ↗</a>
+    <a href="https://www.credly.com/badges/561801c2-7b3b-4ef5-8e51-28356f233c43/linked_in?t=tbdes9" target="_blank" rel="noopener noreferrer" aria-label="Verify CCNA on Credly (opens in a new tab)">CCNA ↗</a>
+    <a href="https://github.com/nikhilks1">GitHub ↗</a>
+    <a href="https://monkeytype.com/profile/niktypr">Monkeytype ↗</a>
+  </div>
+  <form class="cform" id="cform" action="mailto:nikhilks231@gmail.com" method="POST" enctype="text/plain">
+    <div class="cform-row">
+      <label for="cf-name">Name<input id="cf-name" name="name" required autocomplete="name" maxlength="80"></label>
+      <label for="cf-email">Email<input id="cf-email" name="email" type="email" required autocomplete="email" maxlength="120"></label>
+    </div>
+    <label for="cf-msg">Message<textarea id="cf-msg" name="message" rows="4" required maxlength="800"></textarea></label>
+    <button class="btn solid" type="submit">Open email draft →</button>
+    <p class="cform-note" id="cform-note" role="status" hidden>Nothing opened? <a id="cf-gmail" target="_blank" rel="noopener noreferrer">Open in Gmail &#8599;</a></p>
+  </form>
+</section>
+
+</main>
+
+<footer><span>Session complete.</span><span>0 packets dropped</span></footer>
+
 </body>
 </html>
