@@ -160,8 +160,8 @@
       renderer.setSize(width,height,false);
       camera.aspect=width/height;
       fab.position.x=compact.matches?0:1.9;
-      // Fit the switch rows within both dimensions of the mobile canvas.
-      camera.zoom=compact.matches?Math.min(1.5,camera.aspect*.76):1;
+      // Let outer switches bleed past the edges behind the mobile headline.
+      camera.zoom=compact.matches?Math.min(1.55,camera.aspect*1.35):1;
       camera.updateProjectionMatrix();
       pkMat.size=.21*camera.zoom;
       draw(0);

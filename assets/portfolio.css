@@ -180,10 +180,11 @@ footer{padding:30px clamp(148px,calc(100% - 172px),164px) 30px 90px;border-top:1
 }
 @media (max-width:720px), (max-width:1024px) and (orientation:portrait), (min-width:560px) and (max-width:1024px) and (max-height:540px){
   .hero{padding:calc(var(--nav-height,64px) + 6px) 0 56px}
-  /* Reserve a separate row for the topology, even before WebGL loads. */
-  #net3d{position:relative;inset:auto;transform:none;flex:1 0 90px;width:100%;height:0;min-height:0;
-    max-height:min(54vw,280px);margin-bottom:clamp(10px,2svh,20px);background-position:center;background-size:contain}
-  .hero::after{display:none}
+  /* Keep the animated and static topology behind the headline. */
+  #net3d{top:calc(50% - 3rem);bottom:auto;transform:translate(-50%,-50%);
+    height:min(112vw,100%);background-position:center;background-size:180% auto;
+    opacity:.65;mask-image:linear-gradient(transparent,#000 24%,#000 68%,transparent 94%)}
+  .hero::after{background:linear-gradient(105deg,rgba(11,11,13,.78),rgba(11,11,13,.42) 58%,transparent)}
   .hero-content{flex:none;min-width:0}
   .hero p.tag{font-size:clamp(10px,2.5vw,13px);letter-spacing:.08em;padding:7px 12px}
   .hero h1{font-size:clamp(30px,11.2vw,76px);margin:clamp(14px,2.5svh,20px) 0}
@@ -203,9 +204,8 @@ footer{padding:30px clamp(148px,calc(100% - 172px),164px) 30px 90px;border-top:1
   .cform .btn{padding:12px 19px}
 }
 @media (min-width:560px) and (max-width:1024px) and (max-height:540px){
-  .hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center;gap:14px;padding-bottom:46px}
-  .hero-content{grid-area:1/1}
-  #net3d{grid-area:1/2;height:23vw;margin:0}
+  .hero{padding-bottom:46px}
+  #net3d{top:50%;background-size:cover}
   .hero h1{font-size:clamp(34px,6.5vw,58px);margin:14px 0}
   .hero p.tag{font-size:10px}
   .hero .btn{padding-inline:12px;font-size:14px}
