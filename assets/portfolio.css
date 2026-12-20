@@ -211,10 +211,16 @@ footer{padding:30px clamp(148px,calc(100% - 172px),164px) 30px 90px;border-top:1
   .hero .btn{padding-inline:12px;font-size:14px}
   .hero .btns{margin-top:16px}
 }
-@media(max-width:400px), (min-width:560px) and (max-width:675px) and (max-height:540px){
-  .hero p.tag{font-size:11px;line-height:1.5}
-  .hero .cert-divider{display:none}
-  .hero .cert{display:block}
+@media(max-width:720px) and (orientation:portrait){
+  .hero{justify-content:flex-start;min-height:0;
+    padding:calc(var(--nav-height) + clamp(28px,6svh,66px)) 0 clamp(74px,10svh,104px)}
+  .hero p.tag{font-size:clamp(11px,3vw,14px);line-height:1.5}
+  .hero h1{font-size:clamp(42px,min(18.8vw,10svh),100px);line-height:.98;
+    margin:clamp(20px,3svh,32px) 0}
+  .hero p:not(.tag){font-size:clamp(17px,4.65vw,22px);line-height:1.5;color:#b9b9c1}
+  .hero .btns{margin-top:clamp(22px,3.5svh,36px)}
+  .hero .btn{font-size:clamp(14px,3.8vw,18px);padding-block:13px}
+  #net3d{top:45%}
 }
 @media(max-width:400px){
   .hero h1 .line:nth-child(3) span{-webkit-text-stroke-width:1px}
