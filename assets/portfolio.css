@@ -172,8 +172,17 @@ footer{padding:30px clamp(148px,calc(100% - 172px),164px) 30px 90px;border-top:1
   footer{padding-left:var(--mobile-left);padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))}
   .cform input,.cform textarea{font-size:16px}
 }
-@media(max-height:620px), (max-width:760px){
+@media(max-height:620px) and (min-width:761px){
   .card{position:relative;top:auto}
+}
+@media(max-width:760px){
+  .stack{gap:18px}
+  /* Pin below the menu, or let a tall card scroll until its last line is visible. */
+  .card{top:min(calc(var(--nav-height,64px) + 12px),calc(100svh - var(--card-height,100svh) - 24px));
+    box-shadow:0 -10px 24px rgba(0,0,0,.26)}
+  .card .id{padding-right:52px;min-height:32px}
+  .card .n{position:absolute;top:17px;right:18px;font-size:40px;pointer-events:none}
+  .card h3{line-height:1.16;margin-top:12px}
 }
 @media(max-width:346px){
   .mail{font-size:clamp(20px,7.5vw,26px)}

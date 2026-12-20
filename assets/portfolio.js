@@ -31,6 +31,16 @@ addEventListener('resize',scheduleProgress,{passive:true});
 if('ResizeObserver' in window)new ResizeObserver(scheduleProgress).observe(document.body);
 updateProgress();
 
+// Measure only on layout changes, including rotation and font resizing.
+if('ResizeObserver' in window){
+  const cardSizes=new ResizeObserver(entries=>{
+    for(const {target} of entries){
+      target.style.setProperty('--card-height',target.offsetHeight+'px');
+    }
+  });
+  document.querySelectorAll('.stack .card').forEach(card=>cardSizes.observe(card));
+}
+
 const mb=document.querySelector('.menu-btn'),nl=document.getElementById('navlinks');
 function closeMenu(){
   nl.classList.remove('open');
