@@ -75,3 +75,5 @@ Try widths just above and below 720 px, where navigation changes. On a small scr
 A static diagram is expected when reduced motion or a supported data-saving preference is on at page load. It also covers devices without WebGL. The animation pauses when the hero leaves the screen or the tab is hidden. Its drawing buffer is limited to three million pixels to keep high-density screens from doing unnecessary work.
 
 Three.js r128 and both fonts live in `assets/vendor/`. Review the bundled version and its release notes before upgrading. The diagram expects the global `THREE` object. Check the animated and static versions after any library change.
+
+Temporary Vercel deployment test.
