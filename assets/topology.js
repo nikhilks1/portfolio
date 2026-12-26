@@ -25,7 +25,7 @@
     camera.position.set(0,0.9,11);
     camera.lookAt(0,0,0);
 
-    const rig=new THREE.Group();scene.add(rig);      // mouse parallax
+    const rig=new THREE.Group();scene.add(rig);      // pointer parallax
     const fab=new THREE.Group();rig.add(fab);        // the fabric itself
     fab.position.set(1.9,0.2,0);
     fab.rotation.set(-0.10,-0.42,0);
@@ -122,21 +122,64 @@
     const hero=canvas.closest('.hero');
     const compact=matchMedia('(max-width:720px), (max-width:1024px) and (orientation:portrait), (min-width:560px) and (max-width:1024px) and (max-height:540px)');
 
+    // Passive touch events let the browser keep scrolling and pinch zoom.
+    let finger=null,releaseAt=0;
+    const clamp=value=>Math.max(-.5,Math.min(.5,value));
+    function steer(touch){
+      const rect=canvas.getBoundingClientRect();
+      if(!rect.width||!rect.height)return;
+      tx=clamp((touch.clientX-rect.left)/rect.width-.5);
+      ty=clamp((touch.clientY-rect.top)/rect.height-.5);
+    }
+    function release(){
+      finger=null;
+      releaseAt=0;
+      tx=ty=0;
+    }
+    hero.addEventListener('touchstart',event=>{
+      if(event.touches.length!==1||motion.matches||!visible||
+         event.target.closest('a,button,input,textarea,select'))return release();
+      const touch=event.touches[0];
+      finger=touch.identifier;
+      releaseAt=0;
+      steer(touch);
+    },{passive:true});
+    hero.addEventListener('touchmove',event=>{
+      if(finger===null)return;
+      const touch=event.touches[0];
+      if(event.touches.length!==1||touch.identifier!==finger)return release();
+      steer(touch);
+    },{passive:true});
+    hero.addEventListener('touchend',()=>{
+      if(finger===null)return;
+      finger=null;
+      releaseAt=performance.now()+110;
+    },{passive:true});
+    hero.addEventListener('touchcancel',release,{passive:true});
+    addEventListener('blur',release);
     addEventListener('pointermove',event=>{
-      if(event.pointerType==='touch'||motion.matches||!visible)return;
+      if(event.pointerType==='touch'||finger!==null||motion.matches||!visible)return;
+      releaseAt=0;
       tx=event.clientX/innerWidth-.5;
       ty=event.clientY/innerHeight-.5;
     },{passive:true});
-    addEventListener('pointerout',event=>{if(!event.relatedTarget)tx=ty=0},{passive:true});
+    addEventListener('pointerout',event=>{
+      if(event.pointerType!=='touch'&&!event.relatedTarget&&finger===null)release();
+    },{passive:true});
 
     function draw(dt){
       elapsed+=dt;
       fab.rotation.y=(compact.matches?-.12:-.42)+Math.sin(elapsed*.18)*.06;
       fab.position.y=(compact.matches?-.1:.2)+Math.sin(elapsed*.5)*.05;
-      const ease=1-Math.exp(-dt*3.1);
-      mx+=(tx-mx)*ease;my+=(ty-my)*ease;
+      if(releaseAt&&performance.now()>=releaseAt)release();
+      const touching=finger!==null||releaseAt!==0;
+      const ease=1-Math.exp(-dt*(touching?12:4.5));
+      mx+=(tx*(touching?2:1)-mx)*ease;
+      my+=(ty*(touching?2:1)-my)*ease;
       rig.rotation.y=motion.matches?0:mx*.22;
       rig.rotation.x=motion.matches?0:my*.12;
+      const shift=touching?tx*.64:0;
+      rig.position.x=motion.matches?0:rig.position.x+(shift-rig.position.x)*ease;
       for(let i=0;i<PK;i++){
         const packet=packets[i];
         packet.t+=packet.s*dt;
@@ -178,6 +221,7 @@
     function updateAnimation(){
       cancelAnimationFrame(frameId);
       previous=0;
+      if(lost||!visible||document.hidden||motion.matches)release();
       if(lost||!visible||document.hidden)return;
       if(!motion.matches){
         frameId=requestAnimationFrame(tick);
